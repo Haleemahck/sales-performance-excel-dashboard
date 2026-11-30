@@ -1,4 +1,4 @@
-# 📊 Sales Performance & Profitability Analysis (Excel)
+#  Sales Performance & Profitability Analysis (Excel)
 
 An end-to-end data cleaning, exploratory analysis, and interactive dashboard project built in **Microsoft Excel** to evaluate sales performance, profit margins, regional demand, and customer purchasing behavior across Nigerian retail and corporate segments.
 
@@ -6,7 +6,7 @@ An end-to-end data cleaning, exploratory analysis, and interactive dashboard pro
 
 ---
 
-## 🎯 Business Questions Answered
+##  Business Questions Answered
 1. **Salesperson Performance:** Which sales representatives generate the highest total revenue and net profit?
 2. **Product & Category Profitability:** Which product categories and individual SKUs drive the greatest revenue and profit margins?
 3. **Regional Performance:** How do revenue and profit compare across major Nigerian commercial hubs (*Lagos, Port Harcourt, Abuja, Enugu, Kaduna, Kano, Ibadan*)?
@@ -14,7 +14,7 @@ An end-to-end data cleaning, exploratory analysis, and interactive dashboard pro
 
 ---
 
-## 🧹 Data Cleaning & Preparation Log
+##  Data Cleaning & Preparation Log
 Before building PivotTables and visualizations, the raw sales dataset (`49` transaction records) underwent structured cleaning and feature engineering:
 * **Missing Numerical Imputation:** Identified missing `Unit Price` records (e.g., *Desk* in Furniture and *Monitor* in Electronics) and accurately imputed values (`₦120,000` and `₦210,000`) using exact product-level lookup matching against fixed wholesale `Unit Cost`.
 * **Missing Categorical Imputation:** Imputed missing `Payment Method` entries using the statistical mode (**`Card`**).
@@ -26,7 +26,7 @@ Before building PivotTables and visualizations, the raw sales dataset (`49` tran
 
 ---
 
-## 💡 Key Business Insights
+##  Key Business Insights
 * **Top-Line vs. Bottom-Line Leaders:** **Ada** led all salespersons in total revenue (**₦9,289,800**), while **Ade** generated the highest net profit (**₦1,198,050**) due to lower discounting and higher-margin product sales.
 * **Category & Product Drivers:** **Electronics** was the top-performing category (**₦18,002,400** revenue; **₦3,714,550** profit), led by **Laptops** and **Monitors**, followed by **Accessories** (**₦13,155,250**) and **Furniture** (**₦12,094,250**).
 * **Regional Dominance:** **Lagos** (**₦13,427,100** revenue; **₦3,186,450** profit) and **Port Harcourt** (**₦9,289,800** revenue) accounted for over **52%** of total company revenue.
@@ -34,12 +34,12 @@ Before building PivotTables and visualizations, the raw sales dataset (`49` tran
 
 ---
 
-## 🛠️ Tools & Techniques Used
+##  Tools & Techniques Used
 * **Microsoft Excel:** Data Cleaning (`Find & Replace`, `Go To Special`, Mode & Lookup Imputation), Financial Formulas, PivotTables, PivotCharts, Custom Currency Formatting (`₦`), and KPI Cards.
 
 ---
 
-## 📁 Repository Structure
+##  Repository Structure
 * `Sales-Data.xlsx` — Cleaned dataset, PivotTables, and executive Dashboard.
 * `dashboard.png` — High-resolution preview of the final Excel dashboard.
 * `README.md` — Project documentation, cleaning log, and key findings.
